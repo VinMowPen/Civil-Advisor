@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Cuestionario · Civil Advisor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Serif:wght@500;600;700&display=swap">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="band">
+    <div class="wrap">
+        <a class="brand" href="inicio.html" aria-label="Guía de Protección Civil, inicio">
+            <svg viewBox="0 0 40 40" aria-hidden="true">
+                <rect width="40" height="40" rx="4" fill="#FFF4E8"/>
+                <path d="M20 7 8 13v7c0 7.5 5 12.2 12 14 7-1.800 12-6.500 12-14v-7L20 7Z" fill="#6E241B"/>
+                <path d="M20 13v14M13 20h14" stroke="#FFF4E8" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <span><b>Civil Advisor</b><small>Negocios en Sonora</small></span>
+        </a>
+        <span class="scope">Restaurantes y tiendas de abarrotes</span>
+    </div>
+</header>
+
+<main class="wrap">
+    <!-- js/cuestionario.js dibuja aquí el paso actual -->
+    <section id="quiz" aria-live="polite"></section>
+
+    <footer class="foot">
+        <p><b>Confirma antes de actuar.</b> Esta guía orienta, no sustituye a la autoridad. Escribe a la Coordinación
+            Estatal de Protección Civil (cepc@sonora.gob.mx) o acude a la Coordinación Municipal de tu ayuntamiento.</p>
+    </footer>
+</main>
+
+<script src="js/comun.js"></script>
+<script src="js/reglas.js"></script>
+<script src="js/cuestionario.js"></script>
+</body>
+</html>
